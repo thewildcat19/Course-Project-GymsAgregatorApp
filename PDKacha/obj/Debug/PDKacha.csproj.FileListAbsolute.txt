@@ -1,0 +1,53 @@
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\bin\Debug\PDKacha.exe.config
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\bin\Debug\PDKacha.exe
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\bin\Debug\PDKacha.pdb
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\obj\Debug\PDKacha.csproj.AssemblyReference.cache
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\obj\Debug\PDKacha.Form1.resources
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\obj\Debug\PDKacha.Properties.Resources.resources
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\obj\Debug\PDKacha.csproj.GenerateResource.cache
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\obj\Debug\PDKacha.csproj.CoreCompileInputs.cache
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\obj\Debug\PDKacha.exe
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\obj\Debug\PDKacha.pdb
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\bin\Debug\EntityFramework.dll
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\bin\Debug\EntityFramework.SqlServer.dll
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\bin\Debug\EntityFramework.xml
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\bin\Debug\EntityFramework.SqlServer.xml
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\obj\Debug\PDKacha.csproj.CopyComplete
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\obj\Debug\PDKacha.Form2.resources
+D:\.Net\Лабы.netframework\PDKacha\PDKacha\obj\Debug\PDKacha.Form3.resources
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\bin\Debug\PDKacha.exe.config
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\bin\Debug\PDKacha.exe
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\bin\Debug\PDKacha.pdb
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\bin\Debug\EntityFramework.dll
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\bin\Debug\EntityFramework.xml
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\obj\Debug\PDKacha.csproj.AssemblyReference.cache
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\obj\Debug\PDKacha.csproj.SuggestedBindingRedirects.cache
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\obj\Debug\PDKacha.Form1.resources
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\obj\Debug\PDKacha.Form2.resources
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\obj\Debug\PDKacha.Form3.resources
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\obj\Debug\PDKacha.Properties.Resources.resources
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\obj\Debug\PDKacha.csproj.GenerateResource.cache
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\obj\Debug\PDKacha.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\obj\Debug\PDKacha.csproj.CopyComplete
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\obj\Debug\PDKacha.exe
+C:\Users\Admin\OneDrive\Рабочий стол\PDKacha\PDKacha\obj\Debug\PDKacha.pdb
+C:\Code\с sharp\PDKacha\PDKacha\obj\Debug\PDKacha.csproj.AssemblyReference.cache
+C:\Code\с sharp\PDKacha\PDKacha\obj\Debug\PDKacha.csproj.SuggestedBindingRedirects.cache
+C:\Code\с sharp\PDKacha\PDKacha\obj\Debug\PDKacha.Form1.resources
+C:\Code\с sharp\PDKacha\PDKacha\obj\Debug\PDKacha.Form2.resources
+C:\Code\с sharp\PDKacha\PDKacha\obj\Debug\PDKacha.Form3.resources
+C:\Code\с sharp\PDKacha\PDKacha\obj\Debug\PDKacha.Properties.Resources.resources
+C:\Code\с sharp\PDKacha\PDKacha\obj\Debug\PDKacha.csproj.GenerateResource.cache
+C:\Code\с sharp\PDKacha\PDKacha\obj\Debug\PDKacha.csproj.CoreCompileInputs.cache
+C:\Code\с sharp\PDKacha\PDKacha\obj\Debug\PDKacha.exe
+C:\Code\с sharp\PDKacha\PDKacha\obj\Debug\PDKacha.pdb
+C:\Code\с sharp\PDKacha\PDKacha\bin\Debug\PDKacha.exe.config
+C:\Code\с sharp\PDKacha\PDKacha\bin\Debug\PDKacha.exe
+C:\Code\с sharp\PDKacha\PDKacha\bin\Debug\EntityFramework.dll
+C:\Code\с sharp\PDKacha\PDKacha\bin\Debug\EntityFramework.SqlServer.dll
+C:\Code\с sharp\PDKacha\PDKacha\bin\Debug\EntityFramework.xml
+C:\Code\с sharp\PDKacha\PDKacha\bin\Debug\EntityFramework.SqlServer.xml
+C:\Code\с sharp\PDKacha\PDKacha\obj\Debug\PDKacha.csproj.CopyComplete
+C:\Code\с sharp\PDKacha\PDKacha\bin\Debug\PDKacha.pdb
